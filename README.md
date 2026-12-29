@@ -7,8 +7,8 @@ Contém os scripts, critérios e figuras que sustentam o diagnóstico do relató
 
 | Fase | Entrega | Documento |
 |---|---|---|
-| 1 — Oportunidades e visão estratégica | out/2026 | `docs/Relatorio_Executivo_Fase1.docx` |
-| 2 — Casos de uso e desenho dos agentes | [data] | `docs/Relatorio_Executivo_Fase2.docx` |
+| 1 — Oportunidades e visão estratégica | out/2026 | `Relatorio_Executivo_Fase1.pdf` |
+| 2 — Casos de uso e desenho dos agentes | jan/2027 | `Relatorio_Executivo_Fase2.pdf` |
 
 ## Como reproduzir
 
