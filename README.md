@@ -3,7 +3,7 @@
 Repositório do Tech Challenge da Pós-Tech em Agentes de IA (FIAP), Grupo 6.
 Contém os scripts, critérios e figuras que sustentam o diagnóstico do relatório executivo, para que qualquer número do relatório possa ser reproduzido a partir do dataset público.
 
-**Integrantes:** Alberto Felipe Friderichs Barros · Caio Felipe Silveira de Souza · Luana Alves Ziravello · Rafael Meneguelo Lopes · Rodrigo Gonçalves
+**Integrantes:** Caio Felipe Silveira de Souza · Rafael Meneguelo Lopes · Rodrigo Gonçalves
 
 | Fase | Entrega | Documento |
 |---|---|---|
